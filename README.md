@@ -1,1 +1,1 @@
-# go-gin-web
+# zodiac-mng
